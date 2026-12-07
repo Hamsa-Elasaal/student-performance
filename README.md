@@ -16,7 +16,13 @@ Exploratory analysis in Python: distributions of the categorical variables (scho
 
 ## Main finding
 
-Descriptive patterns by school, sex, address and family structure; detailed models: TODO.
+**Past grades carry almost all of the signal, and the demographic gaps are small.** G3 correlates 0.905 with G2 and 0.801 with G1, against −0.360 for the number of past class failures, 0.217 for the mother's education and 0.152 for the father's.
+
+The splits point the same way but are narrower. Boys average 10.91 on G3 against 9.97 for girls, urban students 10.67 against 9.51 for rural, and the GP school 10.49 against 9.85 for MS. 130 of the 395 students fail (32.9%), and the rate is higher for girls (36.1%) than boys (29.4%) and for rural students (37.5%) than urban (31.6%).
+
+Past failures separate the grades more sharply than any of the categorical splits: mean G3 falls from 11.25 with no failures (n = 312) to 8.12 with one (n = 50), 6.24 with two (n = 17) and 5.69 with three (n = 16).
+
+The sample is lopsided, which limits how far the group comparisons can be pushed: 88.4% of the students are at GP against 11.6% at MS, 77.7% urban against 22.3% rural, and 71.1% from families of more than three against 28.9%.
 
 ## Tools used
 
@@ -24,7 +30,7 @@ Descriptive patterns by school, sex, address and family structure; detailed mode
 
 ## How to run / reproduce
 
-Download `student.zip` from UCI, extract `student_data.csv` beside `analysis.ipynb`, then `pip install pandas matplotlib seaborn jupyter` and run the notebook.
+Download `student.zip` from UCI, extract `student-mat.csv` (the 395-student mathematics file), save it comma-separated as `student_data.csv` beside `analysis.ipynb`, then `pip install pandas matplotlib seaborn jupyter` and run the notebook.
 
 ## Contents
 
@@ -35,7 +41,7 @@ Download `student.zip` from UCI, extract `student_data.csv` beside `analysis.ipy
 
 - No raw datasets, exam papers, lecture material, or third-party work are included in this repository.
 - Where a dataset is public, the source is named above so you can download it yourself.
-- Anything not verifiable from the project material is marked **TODO**.
+- The figures above come from running `analysis.ipynb` on `student_data.csv`, built from `student-mat.csv` as described above; the notebook in the repository is stored with its outputs cleared.
 
 ---
 
