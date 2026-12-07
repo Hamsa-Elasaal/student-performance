@@ -38,6 +38,7 @@ Download `student.zip` from UCI, extract `student-mat.csv` (the 395-student math
 
 - analysis.ipynb — the analysis notebook (outputs cleared, no local paths).
 - README.md — this file.
+- `WhatsApp Image 2026-12-08 at 12.24.51 AM.jpeg` — the banner image above.
 
 ## Notes
 
