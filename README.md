@@ -1,3 +1,5 @@
+![Distribution of final grades for 395 students](<WhatsApp Image 2026-12-08 at 12.24.51 AM.jpeg>)
+
 # Student Performance Analysis
 
 Which factors relate to student performance (grades)?
