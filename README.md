@@ -29,7 +29,6 @@ Download `student.zip` from UCI, extract `student_data.csv` beside `analysis.ipy
 ## Contents
 
 - analysis.ipynb — the analysis notebook (outputs cleared, no local paths).
-- project-brief.pdf — a short visual summary of the project.
 - README.md — this file.
 
 ## Notes
