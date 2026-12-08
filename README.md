@@ -2,8 +2,6 @@
 
 # Student Performance Analysis
 
-Which factors relate to student performance (grades)?
-
 ## The question
 
 Which factors relate to student performance (grades)?
@@ -14,7 +12,16 @@ Which factors relate to student performance (grades)?
 
 ## The method
 
-Exploratory analysis in Python: distributions of the categorical variables (school, sex, address, family size, study time) against grades.
+Exploratory analysis in Python (the steps follow the order of the notebook):
+
+1. **Understand the data.** Shape, column types, and a split into numeric and categorical columns.
+2. **Clean.** Checked missing values and duplicate rows, trimmed and lowercased the text columns. Categorical columns stay as text, since this is analysis and not modelling.
+3. **Describe.** Mean, median, mode, standard deviation, variance, skewness and kurtosis for the numeric columns, plus percentiles and IQR for the grades, absences, age and study time.
+4. **Check outliers.** IQR rule and box plots for age, G1, G2, G3 and absences. All were kept: zero grades and long absences are real cases, not errors.
+5. **Categorical variables.** Counts and shares for school, sex, address, family size, parents' status and guardian, with bar charts.
+6. **Grades.** Histograms and density curves for G1, G2 and G3, and a pass/fail split (pass means G3 of 10 or more).
+7. **Correlation.** A correlation matrix of all numeric columns, and scatter plots of G1 and G2 against G3 with a fitted line.
+8. **Group comparisons.** Cross-tabs and G3 averages by sex, address and school, then the effect of past failures and study time on G3.
 
 ## Main finding
 
